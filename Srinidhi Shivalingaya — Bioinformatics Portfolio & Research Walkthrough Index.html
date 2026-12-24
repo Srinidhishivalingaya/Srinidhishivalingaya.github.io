@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srinidhi Shivalingaya | Bioinformatics & Clinical Data Management</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #34d399;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+
+    header {
+      padding: 2.5rem 2rem;
+      background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--green);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 0.5rem; }
+    .subtitle { color: #cbd5e1; font-size: 1.08rem; max-width: 720px; margin-bottom: 1.4rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #0b1120;
+      border-color: var(--accent);
+    }
+    .btn:hover { text-decoration: none; opacity: 0.9; }
+
+    section { margin-bottom: 2.25rem; }
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+      color: #e2e8f0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .card-title { font-size: 1.12rem; font-weight: 700; color: #f8fafc; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    ul { padding-left: 1.25rem; color: #cbd5e1; }
+    li { margin-bottom: 0.45rem; }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.85rem;
+      margin: 1rem 0 1.1rem;
+    }
+    .metric {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+    }
+    .metric-val { font-size: 1.25rem; font-weight: 700; color: var(--accent); }
+    .metric-lbl { font-size: 0.82rem; color: var(--muted); }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.65rem; }
+    .tag {
+      background: var(--accent-soft);
+      color: #bae6fd;
+      padding: 0.28rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Available Immediately • Bengaluru, India (Remote / Global)</div>
+      <h1>Srinidhi Shivalingaya</h1>
+      <p class="subtitle">
+        M.Sc. Life Sciences postgraduate combining <strong>Computational Biology & In Silico Drug Discovery</strong>
+        with industry experience in <strong>Clinical Data Management (ex-Accenture)</strong>, Python, R, and SQL.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/Srinidhishivalingaya" target="_blank" rel="noopener">GitHub (@Srinidhishivalingaya)</a>
+        <a class="btn" href="#research">Research Highlights</a>
+        <a class="btn" href="#experience">Industry Experience</a>
+        <a class="btn" href="#skills">Technical Stack</a>
+      </div>
+    </header>
+
+    <section id="research">
+      <h2>Featured Research — In Silico Drug Discovery</h2>
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">In Silico Identification of Natural Product Inhibitors Targeting the SARS-CoV-2 E-Protein</div>
+          <div class="meta">Co-First Author • Bangalore University • Mar 2020 – Oct 2020</div>
+        </div>
+        <p style="color:#cbd5e1; margin-bottom:0.75rem;">
+          Executed an end-to-end structure-based virtual screening pipeline targeting the SARS-CoV-2 Envelope (E)
+          protein pentameric ion channel to identify Lipinski-compliant phytochemical inhibitors.
+        </p>
+        <div class="metrics">
+          <div class="metric">
+            <div class="metric-val">650</div>
+            <div class="metric-lbl">Natural compounds screened (NPASS & SuperNatural II)</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">~91%</div>
+            <div class="metric-lbl">Template sequence identity (PDB 5X29)</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">>90%</div>
+            <div class="metric-lbl">Residues in favorable Ramachandran regions</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">Bergapten</div>
+            <div class="metric-lbl">Top lead (PubChem: 2355) targeting PHE 26 pore</div>
+          </div>
+        </div>
+        <ul>
+          <li><strong>Sequence & Phylogenetics:</strong> Retrieved SARS-CoV-2 E-protein sequence (<code>BCM16077.1</code>) from NCBI; performed multiple sequence alignment (ClustalW, BLOSUM62) and phylogenetic analysis (PhyML / BioNJ).</li>
+          <li><strong>Homology Modeling & Validation:</strong> Built the pentameric 3D model in SWISS-MODEL (template <code>PDB 5X29</code>), refined steric clashes (NOMAD-Ref / ModRefiner), and verified stereochemical quality via PROCHECK, ERRAT, VERIFY, and PROVE.</li>
+          <li><strong>Pore Mapping & Docking:</strong> Characterized ion-channel binding cavities with CavityPlus and PoreWalker; docked pharmacophore-filtered phytochemicals using PatchDock and SwissDock.</li>
+          <li><strong>Interaction Profiling:</strong> Analyzed non-covalent interactions in PLIP and PyMOL, confirming Bergapten binds conserved <code>PHE 26</code> pore residues via hydrophobic contacts (3.47–3.98 Å) and π–π stacking (4.94 Å), while documenting <em>in vitro</em> validation requirements.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Industry Experience</h2>
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Clinical Data Management Associate — Accenture Solutions Pvt. Ltd.</div>
+          <div class="meta">Apr 2022 – Jan 2023</div>
+        </div>
+        <ul>
+          <li>Managed clinical study start-up, conduct, follow-up, and close-out activities across 5 months of Oncology studies and 2 months of DOC experience in an instrumental study.</li>
+          <li>Reviewed clinical trial datasets and resolved discrepancies and system queries using Medidata Rave, CDW, TAO, JReview, SQL Developer, eTMF, and study management tools.</li>
+          <li>Generated eCRF forms, performed manual data reviews, raised database queries, conducted back-end checks, and handled lab vendor reconciliation.</li>
+          <li>Prepared clean patient groups and clean patient trackers, and actively participated in project review meetings and study status calls.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Stack</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-title">Bioinformatics & CADD</div>
+          <div class="tags">
+            <span class="tag">SWISS-MODEL</span>
+            <span class="tag">PatchDock</span>
+            <span class="tag">SwissDock</span>
+            <span class="tag">PLIP</span>
+            <span class="tag">PyMOL</span>
+            <span class="tag">PROCHECK / ERRAT</span>
+            <span class="tag">CavityPlus / PoreWalker</span>
+            <span class="tag">NCBI BLAST / ClustalW</span>
+            <span class="tag">RDKit</span>
+            <span class="tag">Virtual Screening</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Clinical Data Management</div>
+          <div class="tags">
+            <span class="tag">Medidata Rave</span>
+            <span class="tag">eTMF</span>
+            <span class="tag">JReview</span>
+            <span class="tag">CDW & TAO</span>
+            <span class="tag">eCRF Generation</span>
+            <span class="tag">Query Management</span>
+            <span class="tag">Lab Reconciliation</span>
+            <span class="tag">Oncology Trials</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Programming & Databases</div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL / SQL Developer</span>
+            <span class="tag">R / RStudio</span>
+            <span class="tag">RCSB PDB</span>
+            <span class="tag">PubChem</span>
+            <span class="tag">NPASS / SuperNatural II</span>
+            <span class="tag">Git & GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">M.Sc. in Life Sciences — Bangalore University</div>
+          <div class="meta">Graduated 2021</div>
+        </div>
+        <p style="color:#cbd5e1;">
+          Coursework and research focus in Bioinformatics, Structural Biology, Genomics, Proteomics, and Systems Biology.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Srinidhi Shivalingaya • Hosted on GitHub Pages •
+      <a href="https://github.com/Srinidhishivalingaya" target="_blank" rel="noopener">github.com/Srinidhishivalingaya</a>
+    </footer>
+  </div>
+</body>
+</html>
